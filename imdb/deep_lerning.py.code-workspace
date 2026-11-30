@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../deep_lerning.py"
+		},
+		{
+			"path": "../security_analyzer"
+		},
+		{
+			"path": "../veri_bilimi_ve_uygulamalı_makine_öğrenmesi.py"
+		},
+		{
+			"path": "../security_analyzer_2.py"
+		},
+		{
+			"path": "../web üretici"
+		},
+		{
+			"path": "../deep learning 2"
+		},
+		{
+			"path": "../diyabet analiz "
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
