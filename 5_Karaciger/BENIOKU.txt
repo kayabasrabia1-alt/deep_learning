@@ -1,0 +1,4 @@
+Kurulum: pip install tensorflow scikit-learn pandas matplotlib jupyter
+
+karaciger_ml_vs_ysa.ipynb dosyasini ac, Run All de. CSV ayni klasorde kalmali.
+.html dosyasi ciktilari kurulum yapmadan gormek icindir.
