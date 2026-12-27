@@ -1,0 +1,4 @@
+Kurulum gerekmez.
+
+Calistirma: python saf_python_siniflandirici.py
+Ornek cikti: cikti.txt
