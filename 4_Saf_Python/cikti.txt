@@ -1,0 +1,10 @@
+Baslangic: w1=0.9121  w2=0.8957  b=-0.8869
+Epoch   1 | yanlis=2 | w1=0.9121 w2=0.8957 b=-0.8869
+Epoch   2 | yanlis=0 | w1=0.8121 w2=0.7957 b=-1.0869
+
+Sonuc (2. epoch): w1=0.8121  w2=0.7957  b=-1.0869
+Karar dogrusu: 0.8121*x1 + 0.7957*x2 + -1.0869 = 0
+  giris=(0, 0)  hedef=0  cikis=0
+  giris=(0, 1)  hedef=0  cikis=0
+  giris=(1, 0)  hedef=0  cikis=0
+  giris=(1, 1)  hedef=1  cikis=1
