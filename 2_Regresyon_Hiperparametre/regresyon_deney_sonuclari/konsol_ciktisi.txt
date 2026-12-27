@@ -1,0 +1,147 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798402485.466018   18808 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798402486.212494   18808 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+>>> Deney Başladı: [1_Aktivasyon] -> sigmoid
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 1.325441
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.000402
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000231
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000155
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000105
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000105 | Min Loss: 0.000105 | RMSE: 0.014486 | Süre: 22.81 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> tanh
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.649474
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.003203
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000344
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000121
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000109
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000109 | Min Loss: 0.000109 | RMSE: 0.014764 | Süre: 22.88 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> relu
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001100
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000958
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000874
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000788
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000788 | Min Loss: 0.000788 | RMSE: 0.039701 | Süre: 22.57 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> leaky_relu
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.772591
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001103
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000951
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000868
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000784
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000784 | Min Loss: 0.000784 | RMSE: 0.039594 | Süre: 22.59 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> elu
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.660397
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.002536
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.001707
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000751
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000454
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000454 | Min Loss: 0.000454 | RMSE: 0.030123 | Süre: 22.91 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> prelu
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.002016
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000995
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000256
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000095
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000095 | Min Loss: 0.000095 | RMSE: 0.013813 | Süre: 24.23 sn
+
+>>> Deney Başladı: [1_Aktivasyon] -> silu
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.705112
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.003495
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.003319
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.003048
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.002674
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.002674 | Min Loss: 0.002674 | RMSE: 0.073129 | Süre: 24.13 sn
+
+>>> Deney Başladı: [2_OgrenmeOrani] -> lr_0.001
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.355243
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.041328
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.002566
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.001951
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.001951 | Min Loss: 0.001951 | RMSE: 0.062466 | Süre: 23.17 sn
+
+>>> Deney Başladı: [2_OgrenmeOrani] -> lr_0.01
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001100
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000958
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000874
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000788
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000788 | Min Loss: 0.000788 | RMSE: 0.039701 | Süre: 22.57 sn
+
+>>> Deney Başladı: [2_OgrenmeOrani] -> lr_0.1
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.002622
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.002621
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.002620
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.002619
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.002619 | Min Loss: 0.002619 | RMSE: 0.072379 | Süre: 23.66 sn
+
+>>> Deney Başladı: [3_Optimizer] -> sgd
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.152640
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.053169
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.024978
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.014680
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.014680 | Min Loss: 0.014680 | RMSE: 0.171347 | Süre: 24.50 sn
+
+>>> Deney Başladı: [3_Optimizer] -> adam
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001100
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000958
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000874
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000788
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000788 | Min Loss: 0.000788 | RMSE: 0.039701 | Süre: 24.19 sn
+
+>>> Deney Başladı: [3_Optimizer] -> rmsprop
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001154
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000970
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000871
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000816
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000816 | Min Loss: 0.000804 | RMSE: 0.040389 | Süre: 28.94 sn
+
+>>> Deney Başladı: [4_Baslangic] -> normal
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.773929
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.001100
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.000958
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.000874
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.000788
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.000788 | Min Loss: 0.000788 | RMSE: 0.039701 | Süre: 24.62 sn
+
+>>> Deney Başladı: [4_Baslangic] -> uniform
+  [Başlangıç] Epoch    0 | Kayıp (Loss): 0.675510
+  [İlerleme ] Epoch  250 | Kayıp (Loss): 0.003019
+  [İlerleme ] Epoch  500 | Kayıp (Loss): 0.002641
+  [İlerleme ] Epoch  750 | Kayıp (Loss): 0.002619
+  [İlerleme ] Epoch 1000 | Kayıp (Loss): 0.002616
+  [Tamamlandı] Durum: BAŞARILI | Son Loss: 0.002616 | Min Loss: 0.002616 | RMSE: 0.072331 | Süre: 24.57 sn
+
+===========================================================================
+TÜM DENEYLER TAMAMLANDI (SEED = 2)
+===========================================================================
+      Kategori  Parametre Aktivasyon  Ogrenme_Orani Optimizer Baslangic_Dagilimi  Epoch  Son_Loss  Min_Loss     RMSE  Sure_sn    Durum
+  1_Aktivasyon    sigmoid    sigmoid          0.010      Adam             normal   1000  0.000105  0.000105 0.014486   22.808 BAŞARILI
+  1_Aktivasyon       tanh       tanh          0.010      Adam             normal   1000  0.000109  0.000109 0.014764   22.882 BAŞARILI
+  1_Aktivasyon       relu       relu          0.010      Adam             normal   1000  0.000788  0.000788 0.039701   22.574 BAŞARILI
+  1_Aktivasyon leaky_relu leaky_relu          0.010      Adam             normal   1000  0.000784  0.000784 0.039594   22.589 BAŞARILI
+  1_Aktivasyon        elu        elu          0.010      Adam             normal   1000  0.000454  0.000454 0.030123   22.906 BAŞARILI
+  1_Aktivasyon      prelu      prelu          0.010      Adam             normal   1000  0.000095  0.000095 0.013813   24.226 BAŞARILI
+  1_Aktivasyon       silu       silu          0.010      Adam             normal   1000  0.002674  0.002674 0.073129   24.135 BAŞARILI
+2_OgrenmeOrani   lr_0.001       relu          0.001      Adam             normal   1000  0.001951  0.001951 0.062466   23.172 BAŞARILI
+2_OgrenmeOrani    lr_0.01       relu          0.010      Adam             normal   1000  0.000788  0.000788 0.039701   22.568 BAŞARILI
+2_OgrenmeOrani     lr_0.1       relu          0.100      Adam             normal   1000  0.002619  0.002619 0.072379   23.655 BAŞARILI
+   3_Optimizer        sgd       relu          0.010       SGD             normal   1000  0.014680  0.014680 0.171347   24.504 BAŞARILI
+   3_Optimizer       adam       relu          0.010      Adam             normal   1000  0.000788  0.000788 0.039701   24.194 BAŞARILI
+   3_Optimizer    rmsprop       relu          0.010   RMSprop             normal   1000  0.000816  0.000804 0.040389   28.939 BAŞARILI
+   4_Baslangic     normal       relu          0.010      Adam             normal   1000  0.000788  0.000788 0.039701   24.624 BAŞARILI
+   4_Baslangic    uniform       relu          0.010      Adam            uniform   1000  0.002616  0.002616 0.072331   24.573 BAŞARILI
+
+Tablo kaydedildi : regresyon_deney_sonuclari/karsilastirma_sonuclari.csv
+Özet grafik      : regresyon_deney_sonuclari/ozet_rmse_grafigi.png

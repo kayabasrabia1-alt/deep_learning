@@ -1,0 +1,16 @@
+﻿Kategori,Parametre,Aktivasyon,Ogrenme_Orani,Optimizer,Baslangic_Dagilimi,Epoch,Son_Loss,Min_Loss,RMSE,Sure_sn,Durum
+1_Aktivasyon,sigmoid,sigmoid,0.01,Adam,normal,1000,0.000105,0.000105,0.014486,11.465,BAŞARILI
+1_Aktivasyon,tanh,tanh,0.01,Adam,normal,1000,0.000109,0.000109,0.014764,11.45,BAŞARILI
+1_Aktivasyon,relu,relu,0.01,Adam,normal,1000,0.000788,0.000788,0.039701,11.836,BAŞARILI
+1_Aktivasyon,leaky_relu,leaky_relu,0.01,Adam,normal,1000,0.000784,0.000784,0.039594,14.729,BAŞARILI
+1_Aktivasyon,elu,elu,0.01,Adam,normal,1000,0.000454,0.000454,0.030123,14.935,BAŞARILI
+1_Aktivasyon,prelu,prelu,0.01,Adam,normal,1000,9.5e-05,9.5e-05,0.013813,15.803,BAŞARILI
+1_Aktivasyon,silu,silu,0.01,Adam,normal,1000,0.002674,0.002674,0.073129,15.258,BAŞARILI
+2_OgrenmeOrani,lr_0.001,relu,0.001,Adam,normal,1000,0.001951,0.001951,0.062466,15.88,BAŞARILI
+2_OgrenmeOrani,lr_0.01,relu,0.01,Adam,normal,1000,0.000788,0.000788,0.039701,15.39,BAŞARILI
+2_OgrenmeOrani,lr_0.1,relu,0.1,Adam,normal,1000,0.002619,0.002619,0.072379,14.647,BAŞARILI
+3_Optimizer,sgd,relu,0.01,SGD,normal,1000,0.01468,0.01468,0.171347,15.278,BAŞARILI
+3_Optimizer,adam,relu,0.01,Adam,normal,1000,0.000788,0.000788,0.039701,15.006,BAŞARILI
+3_Optimizer,rmsprop,relu,0.01,RMSprop,normal,1000,0.000816,0.000804,0.040389,12.932,BAŞARILI
+4_Baslangic,normal,relu,0.01,Adam,normal,1000,0.000788,0.000788,0.039701,12.449,BAŞARILI
+4_Baslangic,uniform,relu,0.01,Adam,uniform,1000,0.002616,0.002616,0.072331,11.654,BAŞARILI

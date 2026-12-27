@@ -1,0 +1,4 @@
+Kurulum: pip install tensorflow pandas matplotlib python-docx
+
+Calistirma (bu klasorde): python sinus_hiperparametre_analizi.py
+Raporu yeniden uretmek istersen sonra: python rapor_olustur_regresyon.py (mevcut .docx uzerine yazabilir)
