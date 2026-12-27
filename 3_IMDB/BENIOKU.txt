@@ -1,0 +1,4 @@
+Kurulum: pip install tensorflow scikit-learn pandas matplotlib gdown jupyter
+
+imdb.ipynb dosyasini ac ve hucreleri sirayla calistir. Veri Google Drive'dan iner (internet gerekir).
+Drive indirmesi basarisiz olursa: once en alttaki Kaggle hucresini calistir, sonra bastan basla.
