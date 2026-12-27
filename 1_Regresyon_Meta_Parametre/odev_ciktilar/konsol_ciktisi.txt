@@ -1,0 +1,67 @@
+
+--- TABLO 1: Aktivasyon Fonksiyonları ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+lineer       | MSE: 0.00754 | R2: 0.98499 | Süre: 9.59 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+sigmoid      | MSE: 0.00012 | R2: 0.99977 | Süre: 9.21 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+tanh         | MSE: 0.00013 | R2: 0.99975 | Süre: 8.91 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+relu         | MSE: 0.00528 | R2: 0.98950 | Süre: 8.89 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+leaky_relu   | MSE: 0.00516 | R2: 0.98973 | Süre: 8.99 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+elu          | MSE: 0.00556 | R2: 0.98894 | Süre: 9.05 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+silu         | MSE: 0.00745 | R2: 0.98518 | Süre: 9.32 sn
+
+--- TABLO 2: Öğrenme Oranları ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+0.1          | MSE: 0.00528 | R2: 0.98950 | Süre: 9.37 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+0.01         | MSE: 0.00534 | R2: 0.98938 | Süre: 9.07 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+0.001        | MSE: 0.48673 | R2: 0.03139 | Süre: 8.85 sn
+
+--- TABLO 3: Optimizasyon Yöntemleri ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+SGD          | MSE: 0.00528 | R2: 0.98950 | Süre: 8.70 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+RMSProp      | MSE: 0.01129 | R2: 0.97753 | Süre: 8.93 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+ADAM         | MSE: 0.00672 | R2: 0.98662 | Süre: 9.20 sn
+
+--- TABLO 4: Başlangıç Ağırlık Dağılımları ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+normal       | MSE: 0.00528 | R2: 0.98950 | Süre: 9.23 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+uniform      | MSE: 0.00541 | R2: 0.98924 | Süre: 9.24 sn
+
+--- TABLO 5: Gizli Katman Sayısı ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+1            | MSE: 0.00528 | R2: 0.98950 | Süre: 9.83 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+2            | MSE: 0.50781 | R2: -0.01058 | Süre: 10.13 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+5            | MSE: 0.50781 | R2: -0.01058 | Süre: 10.43 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+10           | MSE: 0.50781 | R2: -0.01058 | Süre: 10.47 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+20           | MSE: 0.50781 | R2: -0.01058 | Süre: 10.89 sn
+
+--- TABLO 6: Gizli Katmandaki Nöron Sayısı ---
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+2            | MSE: 0.00528 | R2: 0.98950 | Süre: 9.73 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+5            | MSE: 0.00528 | R2: 0.98950 | Süre: 9.83 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+10           | MSE: 0.00102 | R2: 0.99797 | Süre: 9.82 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+20           | MSE: 0.00061 | R2: 0.99879 | Süre: 9.75 sn
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+50           | MSE: 0.00063 | R2: 0.99875 | Süre: 9.88 sn
+
+En iyi model: TABLO 1: Aktivasyon Fonksiyonları -> sigmoid | ayar: {'aktivasyon': 'sigmoid', 'ogrenme_orani': 0.1, 'optimizer_tipi': 'sgd', 'gizli_katman_sayisi': 1, 'noron_sayisi': 2, 'dagilim': 'normal'}
+/usr/local/lib/python3.13/site-packages/keras/src/layers/core/dense.py:97: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+Son MSE: 0.000116 | Son R2: 0.999769
+Tablo ve grafikler 'odev_ciktilar' klasörüne kaydedildi.

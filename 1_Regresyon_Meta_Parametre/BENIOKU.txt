@@ -1,0 +1,4 @@
+Kurulum: pip install tensorflow scikit-learn matplotlib numpy
+
+Calistirma (bu klasorde): python odev.py
+25 kadar model egitilir, birkac dakika surer. Ciktilar odev_ciktilar klasorune yazilir.
