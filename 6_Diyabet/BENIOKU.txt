@@ -1,0 +1,4 @@
+Kurulum: pip install tensorflow scikit-learn pandas matplotlib jupyter
+
+diyabet.ipynb dosyasini ac ve Run All de (CSV ayni klasorde kalmali).
+diyabet.html: ciktilari kurulum yapmadan gormek icin.
